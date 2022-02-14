@@ -21,4 +21,4 @@ Ingresar la constraseña que es
 Una vez dentro de la maquina virtual, no tendra internet, ya que la ip esta estatica, asi que la debemos cambiar a ip dinamica de la siguiente manera: 
 
 - En la barra de tareas buscamos el icono de internet: 
-![](https://ibb.co/gvBTspw){width=100 height=height}
+[Screen-Shot-2022-02-14-at-11-22-58-AM.png](https://postimg.cc/t7W1CpKx)
