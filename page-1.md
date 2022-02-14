@@ -21,4 +21,11 @@ Ingresar la constraseña que es
 Una vez dentro de la maquina virtual, no tendra internet, ya que la ip esta estatica, asi que la debemos cambiar a ip dinamica de la siguiente manera: 
 
 - En la barra de tareas buscamos el icono de internet: 
-[![Screen-Shot-2022-02-14-at-11-22-58-AM.png](https://i.postimg.cc/J7djxhKP/Screen-Shot-2022-02-14-at-11-22-58-AM.png)](https://postimg.cc/t7W1CpKx)
+
+    [![Screen-Shot-2022-02-14-at-11-22-58-AM.png](https://i.postimg.cc/yY4ctG4Z/Screen-Shot-2022-02-14-at-11-22-58-AM.png)](https://postimg.cc/dD6hT40s)
+    
+- Luego le damos click derecho y seleccionamos Open network and Sharing center
+    [![Screen-Shot-2022-02-14-at-11-37-16-AM.png](https://i.postimg.cc/SsLksjRq/Screen-Shot-2022-02-14-at-11-37-16-AM.png)](https://postimg.cc/34wPf82b)
+
+- Luego a Change adapter settings
+    [![Screen-Shot-2022-02-14-at-11-39-13-AM.png](https://i.postimg.cc/8crdMQ81/Screen-Shot-2022-02-14-at-11-39-13-AM.png)](https://postimg.cc/xNnbVZT7)
