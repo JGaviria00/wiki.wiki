@@ -24,8 +24,26 @@ Una vez dentro de la maquina virtual, no tendra internet, ya que la ip esta esta
 
     [![Screen-Shot-2022-02-14-at-11-22-58-AM.png](https://i.postimg.cc/yY4ctG4Z/Screen-Shot-2022-02-14-at-11-22-58-AM.png)](https://postimg.cc/dD6hT40s)
     
-- Luego le damos click derecho y seleccionamos Open network and Sharing center
+- Luego le damos click derecho y seleccionamos Open network and Sharing center.
     [![Screen-Shot-2022-02-14-at-11-37-16-AM.png](https://i.postimg.cc/SsLksjRq/Screen-Shot-2022-02-14-at-11-37-16-AM.png)](https://postimg.cc/34wPf82b)
 
-- Luego a Change adapter settings
+- Luego a Change adapter settings.
     [![Screen-Shot-2022-02-14-at-11-39-13-AM.png](https://i.postimg.cc/8crdMQ81/Screen-Shot-2022-02-14-at-11-39-13-AM.png)](https://postimg.cc/xNnbVZT7)
+- Luego buscamos el ethernet 2, click derecho y properties.
+    [![Screen-Shot-2022-02-14-at-11-45-41-AM.png](https://i.postimg.cc/3ws2hf4V/Screen-Shot-2022-02-14-at-11-45-41-AM.png)](https://postimg.cc/xkPXyRP3)
+- Buscamos el IPV4, lo seleccionamos y le damos en properties.
+    [![Screen-Shot-2022-02-14-at-11-46-16-AM.png](https://i.postimg.cc/W4ghGNzY/Screen-Shot-2022-02-14-at-11-46-16-AM.png)](https://postimg.cc/8FkpDVhL)
+- Seleccionamos *obtain an IP addres automatically* y tambien seleccionamos *obtain DNS server address automatically*.
+    [![Screen-Shot-2022-02-14-at-11-46-57-AM.png](https://i.postimg.cc/3wKPB9xM/Screen-Shot-2022-02-14-at-11-46-57-AM.png)](https://postimg.cc/870KkRvw)
+- Despues de unos segundos nos aparecera una venta de windows en la parte derecha, debemos dar *YES*
+
+## 5to paso
+Ahora debemos configurar la VPN para acceder a la base de datos. 
+- En nuestra mac seleccionamos el icono de VMware y le damos click derecho y seleccionamos *Virtual machine library*.
+- Buscamos la maquina en la que estamos trabajando, click derecho y seleccionamos settings. 
+    [![Screen-Shot-2022-02-14-at-12-05-21-PM.png](https://i.postimg.cc/VkR7YCjm/Screen-Shot-2022-02-14-at-12-05-21-PM.png)](https://postimg.cc/K117f4qH)
+- Seleccionamos *netword adaoter*
+    [![Screen-Shot-2022-02-14-at-12-03-31-PM.png](https://i.postimg.cc/JznXkDf1/Screen-Shot-2022-02-14-at-12-03-31-PM.png)](https://postimg.cc/RNkqrFC8)
+- Y seleccionamos *Share with my Mac*.
+    [![Screen-Shot-2022-02-14-at-12-04-02-PM.png](https://i.postimg.cc/L4Dh34Bh/Screen-Shot-2022-02-14-at-12-04-02-PM.png)](https://postimg.cc/z3LJJrQ1)
+- Ya hecho esto podemos encender la VPN directamente desde nuestra mac.
