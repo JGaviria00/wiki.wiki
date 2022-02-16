@@ -46,4 +46,14 @@ Ahora debemos configurar la VPN para acceder a la base de datos.
     [![Screen-Shot-2022-02-14-at-12-03-31-PM.png](https://i.postimg.cc/JznXkDf1/Screen-Shot-2022-02-14-at-12-03-31-PM.png)](https://postimg.cc/RNkqrFC8)
 - Y seleccionamos *Share with my Mac*.
     [![Screen-Shot-2022-02-14-at-12-04-02-PM.png](https://i.postimg.cc/L4Dh34Bh/Screen-Shot-2022-02-14-at-12-04-02-PM.png)](https://postimg.cc/z3LJJrQ1)
-- Ya hecho esto podemos encender la VPN directamente desde nuestra mac.
+- Ya hecho esto podemos encender la VPN directamente desde nuestra mac. 
+
+## 6to paso
+Por ultimo debemos cambiar la identidad del git por la nuestra, para no hacer commits a nombre de otra persona. 
+- Abrimos el **git bach**.
+    [![Screen-Shot-2022-02-16-at-9-34-53-AM.png](https://i.postimg.cc/xCMjD8db/Screen-Shot-2022-02-16-at-9-34-53-AM.png)](https://postimg.cc/MMZJ1WVW)
+- Y escribimos los siguientes comandos. 
+    ```sh
+    git config --global user.email "you@example.com"
+    git config --global user.name "Your Name"
+    ```
