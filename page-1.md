@@ -63,7 +63,7 @@ Now you’ll have to set up the VPN to access the database.
 - You can now turn on the VPN directly from your Mac. 
 
 ------------
-## 6to paso
+## Step 6
 At last, you’ll have to identify yourself in git, so you will not commit anything under someone else's name.
 - Open **git bach**.
 
