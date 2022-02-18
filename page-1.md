@@ -4,7 +4,7 @@
 - Have a gmail account on the condorlabs.io domain 
 - Installing VMware Fusion
  [VMware Fusion](https://www.vmware.com/go/getfusion).
-- Install and set up [FortiClient VPN](https://filestore.fortinet.com/forticlient/downloads/FortiClientVPNOnlineInstaller_6.2.dmg) Activation key required, ask NULL by private slack message).
+- Install and set up [FortiClient VPN](https://filestore.fortinet.com/forticlient/downloads/FortiClientVPNOnlineInstaller_6.2.dmg) (Activation key required, ask NULL by private slack message).
 ------------
 ### Step 1
 
