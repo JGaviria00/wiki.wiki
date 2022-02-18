@@ -75,7 +75,7 @@ At last, you’ll have to identify yourself in git, so you will not commit anyth
     ```
 
 ------------
-Once everything is configured, you can work with the services, we also have this [wiki] (https://github.com/cebroker/ceb-secure/wiki/CEB-set-up#lets-try-our-configurations) where you can validate and make sure all these services are working properly (like Homepage, APIv2, launchpad, CEB secure, etc).
+Once everything is configured, you can work with the services, we also have this [wiki](https://github.com/cebroker/ceb-secure/wiki/CEB-set-up#lets-try-our-configurations) where you can validate and make sure all these services are working properly (like Homepage, APIv2, launchpad, CEB secure, etc).
 
 ------------
 For more reference, [here you have more info](https://cebroker.slack.com/archives/G8E6S5GP6/p1638305428253100).
