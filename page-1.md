@@ -54,7 +54,7 @@ Now you’ll have to set up the VPN to access the database.
 - Find the machine you're working with, right click and select settings.
 
     [![Screen-Shot-2022-02-14-at-12-05-21-PM.png](https://i.postimg.cc/VkR7YCjm/Screen-Shot-2022-02-14-at-12-05-21-PM.png)](https://postimg.cc/K117f4qH)
-- Click *netword adaoter*
+- Click *netword adapter*
 
     [![Screen-Shot-2022-02-14-at-12-03-31-PM.png](https://i.postimg.cc/JznXkDf1/Screen-Shot-2022-02-14-at-12-03-31-PM.png)](https://postimg.cc/RNkqrFC8)
 - Select *Share with my Mac*.
