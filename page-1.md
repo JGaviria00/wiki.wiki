@@ -1,11 +1,10 @@
 # Virtual machine
 
-
 ### Requirements
 - Have a gmail account on the condorlabs.io domain 
 - Installing VMware Fusion
  [VMware Fusion](https://www.vmware.com/go/getfusion).
-- Tener instalado y configurado [FortiClient VPN](https://filestore.fortinet.com/forticlient/downloads/FortiClientVPNOnlineInstaller_6.2.dmg) (Se necesita clave de activacion, preguntar a NULL por interno de slack).
+- Install and set up [FortiClient VPN](https://filestore.fortinet.com/forticlient/downloads/FortiClientVPNOnlineInstaller_6.2.dmg) Activation key required, ask NULL by private slack message).
 ------------
 ### Step 1
 
@@ -52,7 +51,7 @@ Once using the virtual machine, you will not have internet connection since the 
 ## Step 5
 Now you’ll have to set up the VPN to access the database.
 - In your Mac right click VMware and select **Virtual machine library**.
-- Buscamos la maquina en la que estamos trabajando, click derecho y seleccionamos settings. 
+- Find the machine you're working with, right click and select settings.
 
     [![Screen-Shot-2022-02-14-at-12-05-21-PM.png](https://i.postimg.cc/VkR7YCjm/Screen-Shot-2022-02-14-at-12-05-21-PM.png)](https://postimg.cc/K117f4qH)
 - Click *netword adaoter*
@@ -76,7 +75,7 @@ At last, you’ll have to identify yourself in git, so you will not commit anyth
     ```
 
 ------------
-Una vez esta todo configurado, ya puedes trabajar en los servicios, ademas tenemos esta [wiki](https://github.com/cebroker/ceb-secure/wiki/CEB-set-up#lets-try-our-configurations) donde pasan una serie de validaciones para confirmar que todos esos servicios esten funcionando apropiadamente (como el Homepage, APIv2, launchpad, CEB secure, etc).
+Once everything is configured, you can work with the services, we also have this [wiki] (https://github.com/cebroker/ceb-secure/wiki/CEB-set-up#lets-try-our-configurations) where you can validate and make sure all these services are working properly (like Homepage, APIv2, launchpad, CEB secure, etc).
 
 ------------
 For more reference, [here you have more info](https://cebroker.slack.com/archives/G8E6S5GP6/p1638305428253100).
