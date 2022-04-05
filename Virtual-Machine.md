@@ -6,7 +6,7 @@
  [VMware Fusion](https://www.vmware.com/go/getfusion).
 - Install and set up [FortiClient VPN](https://filestore.fortinet.com/forticlient/downloads/FortiClientVPNOnlineInstaller_6.2.dmg) (Activation key required, ask NULL by private slack message).
 ------------
-### Step 1
+## Step 1
 
 Download the [virtual machine](https://drive.google.com/file/d/18Uq8pqpWZDm-mU4VbB8hIhgcs8OnlmKN/view).
 
