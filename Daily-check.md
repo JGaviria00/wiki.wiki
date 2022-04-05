@@ -71,30 +71,30 @@ JAX
 * BOARD_PROVIDER_CYCLE_UPDATE [Link](https://mail.google.com/mail/u/0/#search/BOARD_PROVIDER_CYCLE_UPDATE)
 * CLEAN_COURSE_CREDIT_TAB [Link](https://mail.google.com/mail/u/0/#search/CLEAN_COURSE_CREDIT_TAB)
 * PUBLISH_COURSE_COMPLETED [Link](https://mail.google.com/mail/u/0/#search/PUBLISH_COURSE_COMPLETED)
-* UPDATE_PROVIDER_FIELDS
-* PROV_EXPIRE_MESSAGE
-* PROV_EXPIRE
-* PAY_BYCHECK_EXPIRE
-* REPORTS_SYSTEM_PROV
-* REPORTS_APPROVED_PROV
-* PROV_ROSTER_NOTIFICATIONS
-* TRUNCATE_COURSE_SEARCH_RANDOM
-* PROVIDER_RATING_HIS
-* PROVIDER_AVERAGE_REP
-* WAX_ROSTER_UPLOAD_POST
-* WAX_ES_FILES_GENERATOR
-* WAX_ROSTER_UPLOAD_HISTORY
-* JOB_MIGRATE_PROVIDERS
-* PKG_WORKFLOW_MANAGER
-* Windows Console App JAX
+* UPDATE_PROVIDER_FIELDS [Link](https://mail.google.com/mail/u/0/#search/UPDATE_PROVIDER_FIELDS)
+* PROV_EXPIRE_MESSAGE [Link](https://mail.google.com/mail/u/0/#search/PROV_EXPIRE_MESSAGE)
+* PROV_EXPIRE [Link](https://mail.google.com/mail/u/0/#search/PROV_EXPIRE)
+* PAY_BYCHECK_EXPIRE [Link](https://mail.google.com/mail/u/0/#search/PAY_BYCHECK_EXPIRE)
+* REPORTS_SYSTEM_PROV [Link](https://mail.google.com/mail/u/0/#search/REPORTS_SYSTEM_PROV)
+* REPORTS_APPROVED_PROV [Link](https://mail.google.com/mail/u/0/#search/REPORTS_APPROVED_PROV)
+* PROV_ROSTER_NOTIFICATIONS [Link](https://mail.google.com/mail/u/0/#search/PROV_ROSTER_NOTIFICATIONS)
+* TRUNCATE_COURSE_SEARCH_RANDOM [Link](https://mail.google.com/mail/u/0/#search/TRUNCATE_COURSE_SEARCH_RANDOM)
+* PROVIDER_RATING_HIS [Link](https://mail.google.com/mail/u/0/#search/PROVIDER_RATING_HIS)
+* PROVIDER_AVERAGE_REP [Link](https://mail.google.com/mail/u/0/#search/PROVIDER_AVERAGE_REP)
+* WAX_ROSTER_UPLOAD_POST [Link](https://mail.google.com/mail/u/0/#search/WAX_ROSTER_UPLOAD_POST)
+* WAX_ES_FILES_GENERATOR [Link](https://mail.google.com/mail/u/0/#search/WAX_ES_FILES_GENERATOR)
+* WAX_ROSTER_UPLOAD_HISTORY [Link](https://mail.google.com/mail/u/0/#search/WAX_ROSTER_UPLOAD_HISTORY)
+* JOB_MIGRATE_PROVIDERS [Link](https://mail.google.com/mail/u/0/#search/JOB_MIGRATE_PROVIDERS)
+* PKG_WORKFLOW_MANAGER [Link](https://mail.google.com/mail/u/0/#search/PKG_WORKFLOW_MANAGER)
+* Windows Console App JAX [Link](https://mail.google.com/mail/u/0/#search/Windows+Console+App+JAX)
 * Course adoption app ImportBoardCoursesProcess; uses the proc Pkg_Course_Adoption_Api.job_course_adoption
 
 BDU
 
-* RESET_COURSE_MANIPULATION_JOB
-* COURSE_NOTIFICATIONS
-* JOB_APPLICATIONS_DISAPPEARED
-* JOB_UPDATE_NOT_OFFERING
+* RESET_COURSE_MANIPULATION_JOB [Link](https://mail.google.com/mail/u/0/#search/RESET_COURSE_MANIPULATION_JOB)
+* COURSE_NOTIFICATIONS [Link](https://mail.google.com/mail/u/0/#search/COURSE_NOTIFICATIONS)
+* JOB_APPLICATIONS_DISAPPEARED [Link](https://mail.google.com/mail/u/0/#search/JOB_APPLICATIONS_DISAPPEARED)
+* JOB_UPDATE_NOT_OFFERING [Link](https://mail.google.com/mail/u/0/#search/JOB_UPDATE_NOT_OFFERING)
 
 ---
 ## SyncLMS Issues
