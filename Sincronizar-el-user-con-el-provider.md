@@ -7,8 +7,7 @@ Authorization: {token}
 Body: { "users": [{user id}] }
 ```
 
-Verificar que todo esta bien. 
-
+Verificar que todo esta bien, vamos a Robo 3t
 ``` bash
 |-- .Providers
     |-- .Provider
