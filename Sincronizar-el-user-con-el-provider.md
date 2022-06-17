@@ -13,7 +13,7 @@ Robo 3t
  - Providers
   - Providers
 ```js
-   db.getCollection('providers').find({providerId: 62176})
+   db.getCollection('providers').find({providerId: {provider id}})
 ```
    - Users
     - Deberia estar el user id que sincronizamos
