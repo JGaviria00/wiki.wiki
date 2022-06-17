@@ -26,5 +26,5 @@ db.getCollection('providers').find({providerId: 62176})
 
 Buscamos el array Users y deberia esta nuesto userId en nuestro caso 12643698. 
 
-![](https://ibb.co/b1MnfDH)
+![](https://iili.io/hSokAP.png)
 
