@@ -24,7 +24,7 @@ Verificar que todo esta bien, vamos a Robo 3t y entramos a:
 db.getCollection('providers').find({providerId: 62176}) 
 ```
 
-Buscamos el array Users y deberia esta nuesto userId en nuestro caso 12643698. 
+Buscamos el array Users y deberia esta nuesto userId en nuestro caso **12643698**. 
 
 ![hSoUog.md.png](https://iili.io/hSoUog.png)
 
