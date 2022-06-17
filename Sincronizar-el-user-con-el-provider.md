@@ -14,6 +14,6 @@ Verificar que todo esta bien.
    * [collection](./providers/collection)
       * [providers](./providers/collection/providers)
   
-      * ```js db.getCollection('providers').find({providerId: 62176}) ```
+ ```js db.getCollection('providers').find({providerId: 62176}) ```
    - Users
     - Deberia estar el user id que sincronizamos
