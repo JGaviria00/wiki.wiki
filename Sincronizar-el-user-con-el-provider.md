@@ -12,7 +12,7 @@ Verificar que todo esta bien.
 Robo 3t
  - Providers
   - Providers
-```json
+```js
    db.getCollection('providers').find({providerId: 62176})
 ```
    - Users
