@@ -9,10 +9,9 @@ Body: { "users": [{user id}] }
 
 Verificar que todo esta bien, vamos a Robo 3t y entramos a:
 ``` bash
-|-- .Providers
-    |-- .Provider
-        |-- .collection
-            |-- providers
+|-- .providers
+    |-- .Collection
+        |-- providers
 ```
 ```js 
 db.getCollection('providers').find({providerId: 62176}) 
