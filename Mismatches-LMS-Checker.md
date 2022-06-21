@@ -1,5 +1,8 @@
 # Mismatches LMS Checker
 
+
+[![hi8aN1.md.png](https://iili.io/hi8aN1.md.png)](https://freeimage.host/i/hi8aN1)
+
 Antes de nada verificamos que no sea un falso positivo, primero abrimos estos dos ELKs. 
 
 [LMS sync MSG_NOT_PROCESSED](https://elk.cebroker.com/app/kibana#/discover?_g=(refreshInterval:(pause:!t,value:0),time:(from:now-24h,mode:quick,to:now))&_a=(columns:!(hostName,messageEvent.level,messageEvent.data),index:'87ebc1b0-c196-11e8-ad5e-f9bdcb114973',interval:auto,query:(language:lucene,query:'appName:%20"sync-lms"%20%26%26%20("MSG_NOT_PROCESSED"%20%7C%7C%20"LMS.COURSE.FAILED"%20%7C%7C%20"ATTENDEE_NOT_FOUND")'),sort:!('@timestamp',desc)))
