@@ -11,3 +11,4 @@ Aleatoriamente tomamos un mensaje del timpo **MSG_NOT_PROCESSED** y tomamos su *
 ```bash
 aws --profile prod --region us-east-1 lambda invoke --function-name ceb-cwelk-providers-checker-lms-prod --cli-binary-format raw-in-base64-out --payload '{"startDate": "2022-06-02T00:12:00.000Z", "endDate": "2022-06-02T23:59:00.999Z"}' out --log-type Tail --query 'LogResult' --output text |  base64 -d
 ``` 
+
