@@ -1,7 +1,7 @@
 # Mismatches LMS Checker
 
 
-[![hi8aN1.md.png](https://iili.io/hi8aN1.md.png)](https://freeimage.host/i/hi8aN1)
+[hi8aN1.md.png](https://iili.io/hi8aN1.md.png)]
 
 Antes de nada verificamos que no sea un falso positivo, primero abrimos estos dos ELKs. 
 
