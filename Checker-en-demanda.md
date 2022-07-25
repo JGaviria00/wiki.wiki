@@ -22,3 +22,18 @@ aws --profile prod-ec --region us-east-1 lambda invoke --function-name ceb-cwelk
 Recorda cambiar la fecha por el dia y hora que necesitamos el checker.
 
 ---
+
+Verificar que todo esta bien, vamos a atlas  y entramos a:
+``` bash
+|-- .Roster posting service
+    |-- .Browse collection
+        |-- events
+```
+
+```js 
+{"completion.courseId":"678835", "completion.licenseeId":"5432763"}
+```
+
+NOTA: para esta busqueda tomamos como base estos valores   RN9447817 - 30-5432763 - 20-678835
+
+---
