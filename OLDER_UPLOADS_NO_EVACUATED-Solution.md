@@ -4,7 +4,7 @@ En el siguiente [ELK](https://elk.cebroker.com/app/kibana#/discover?_g=(refreshI
 
 En el primer log tomamos todos los heasersIDs
 
-![image.png](https://i.postimg.cc/1XBKJGk5/image.png)
+![image.png](https://i.postimg.cc/V6vJtjYc/image.png)
 
 --- 
 # Script
