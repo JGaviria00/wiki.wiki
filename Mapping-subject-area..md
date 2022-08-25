@@ -8,7 +8,7 @@ Run in mongo - authorization mapping subject area.
 Hey guys could you please run this query? 
 
  
-db.getCollection('settingsproviders').updateOne({ name: "mappingSubjectArea" },{$addToSet: { 'providers': 21322 } })
+`db.getCollection('settingsproviders').updateOne({ name: "mappingSubjectArea" },{$addToSet: { 'providers': 21322 } })`
 
  
 Thanks.
