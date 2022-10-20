@@ -25,7 +25,7 @@ Dashboard: https://metrics.cebroker.com/d/zFl_14tGz/course-mapper?orgId=1&from=n
 
 ## 6. Identificamos que mensajes estaban pegados.
 
-En este paso verificamos cuales son los mensajes que tienen más de 10 Receive count, y los eliminamos.
+En este paso verificamos cuales son los mensajes que tienen más de 100 Receive count, y los eliminamos.
 
 ![image.png](https://i.postimg.cc/fbg5PjHs/image.png)
 
