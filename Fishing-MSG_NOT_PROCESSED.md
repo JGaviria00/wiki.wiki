@@ -24,7 +24,7 @@ Dashboard: https://metrics.cebroker.com/d/zFl_14tGz/course-mapper?orgId=1&from=n
 
 En este paso verificamos cuales son los mensajes que tienen más de 10 Receive count, y los eliminamos.
 
-![image.png](https://i.postimg.cc/dVVMC6pm/image.png)
+![image.png](https://i.postimg.cc/fbg5PjHs/image.png)
 
 ## 5. Repetimos el número de veces que sea necesario hasta que la alerta desaparezca
 
