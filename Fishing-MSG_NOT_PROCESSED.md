@@ -4,9 +4,12 @@
 Este Support es para solucionar esta alerta:
 
 ![image.png](https://i.postimg.cc/PJJZZBbn/image.png)
-La idea es reducir esta gráfica a que marque cero.
+---
 
+La idea es reducir esta gráfica a que marque cero.
+---
 ![image.png](https://i.postimg.cc/c1vBvnFg/image.png)
+
 Dashboard: https://metrics.cebroker.com/d/zFl_14tGz/course-mapper?orgId=1&from=now-24h&to=now
 
 
